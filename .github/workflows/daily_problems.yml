@@ -1,0 +1,39 @@
+name: Daily Algorithm Problems
+
+on:
+  schedule:
+    # 매일 KST 오전 9시 (UTC 0시)
+    - cron: '0 0 * * *'
+  workflow_dispatch: # 수동 실행 지원
+
+jobs:
+  send-problems:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Crawl problems (weekly refresh)
+        run: python -m src.main crawl
+
+      - name: Send daily problems
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DAILY_PROBLEM_COUNT: ${{ vars.DAILY_PROBLEM_COUNT || '3' }}
+        run: python -m src.main send
+
+      - name: Commit updated history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --staged --quiet || git commit -m "chore: update problem data and history"
+          git push

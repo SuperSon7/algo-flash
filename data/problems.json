@@ -1,0 +1,3071 @@
+[
+  {
+    "category": "기초 코드 작성 요령 II",
+    "problems": [
+      {
+        "id": 10871,
+        "title": "X보다 작은 수",
+        "link": "https://www.acmicpc.net/problem/10871",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1000,
+        "title": "A+B",
+        "link": "https://www.acmicpc.net/problem/1000",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2557,
+        "title": "Hello World",
+        "link": "https://www.acmicpc.net/problem/2557",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 10171,
+        "title": "고양이",
+        "link": "https://www.acmicpc.net/problem/10171",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 10869,
+        "title": "사칙연산",
+        "link": "https://www.acmicpc.net/problem/10869",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 9498,
+        "title": "시험 성적",
+        "link": "https://www.acmicpc.net/problem/9498",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2752,
+        "title": "세수정렬",
+        "link": "https://www.acmicpc.net/problem/2752",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2753,
+        "title": "윤년",
+        "link": "https://www.acmicpc.net/problem/2753",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2480,
+        "title": "주사위 세개",
+        "link": "https://www.acmicpc.net/problem/2480",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2490,
+        "title": "윷놀이",
+        "link": "https://www.acmicpc.net/problem/2490",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2576,
+        "title": "홀수",
+        "link": "https://www.acmicpc.net/problem/2576",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2587,
+        "title": "대표값2",
+        "link": "https://www.acmicpc.net/problem/2587",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2309,
+        "title": "일곱 난쟁이",
+        "link": "https://www.acmicpc.net/problem/2309",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 10093,
+        "title": "숫자",
+        "link": "https://www.acmicpc.net/problem/10093",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1267,
+        "title": "핸드폰 요금",
+        "link": "https://www.acmicpc.net/problem/1267",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 10804,
+        "title": "카드 역배치",
+        "link": "https://www.acmicpc.net/problem/10804",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 15552,
+        "title": "빠른 A+B",
+        "link": "https://www.acmicpc.net/problem/15552",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2438,
+        "title": "별 찍기 - 1",
+        "link": "https://www.acmicpc.net/problem/2438",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2439,
+        "title": "별 찍기 - 2",
+        "link": "https://www.acmicpc.net/problem/2439",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2440,
+        "title": "별 찍기 - 3",
+        "link": "https://www.acmicpc.net/problem/2440",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2441,
+        "title": "별 찍기 - 4",
+        "link": "https://www.acmicpc.net/problem/2441",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2442,
+        "title": "별 찍기 - 5",
+        "link": "https://www.acmicpc.net/problem/2442",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2443,
+        "title": "별 찍기 - 6",
+        "link": "https://www.acmicpc.net/problem/2443",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2444,
+        "title": "별 찍기 - 7",
+        "link": "https://www.acmicpc.net/problem/2444",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2445,
+        "title": "별 찍기 - 8",
+        "link": "https://www.acmicpc.net/problem/2445",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2446,
+        "title": "별 찍기 - 9",
+        "link": "https://www.acmicpc.net/problem/2446",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2562,
+        "title": "최댓값",
+        "link": "https://www.acmicpc.net/problem/2562",
+        "difficulty": "| 기본 문제"
+      }
+    ]
+  },
+  {
+    "category": "배열",
+    "problems": [
+      {
+        "id": 10808,
+        "title": "알파벳 개수",
+        "link": "https://www.acmicpc.net/problem/10808",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 2577,
+        "title": "숫자의 개수",
+        "link": "https://www.acmicpc.net/problem/2577",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1475,
+        "title": "방 번호",
+        "link": "https://www.acmicpc.net/problem/1475",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 3273,
+        "title": "두 수의 합",
+        "link": "https://www.acmicpc.net/problem/3273",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 10807,
+        "title": "개수 세기",
+        "link": "https://www.acmicpc.net/problem/10807",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 13300,
+        "title": "방 배정",
+        "link": "https://www.acmicpc.net/problem/13300",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 11328,
+        "title": "Strfry",
+        "link": "https://www.acmicpc.net/problem/11328",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1919,
+        "title": "애너그램 만들기",
+        "link": "https://www.acmicpc.net/problem/1919",
+        "difficulty": "| 기본 문제"
+      }
+    ]
+  },
+  {
+    "category": "연결 리스트",
+    "problems": [
+      {
+        "id": 1406,
+        "title": "에디터",
+        "link": "https://www.acmicpc.net/problem/1406",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 5397,
+        "title": "키로거",
+        "link": "https://www.acmicpc.net/problem/5397",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1158,
+        "title": "요세푸스 문제",
+        "link": "https://www.acmicpc.net/problem/1158",
+        "difficulty": "| 기본 문제"
+      }
+    ]
+  },
+  {
+    "category": "스택",
+    "problems": [
+      {
+        "id": 10828,
+        "title": "스택",
+        "link": "https://www.acmicpc.net/problem/10828",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 10773,
+        "title": "제로",
+        "link": "https://www.acmicpc.net/problem/10773",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1874,
+        "title": "스택 수열",
+        "link": "https://www.acmicpc.net/problem/1874",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2493,
+        "title": "탑",
+        "link": "https://www.acmicpc.net/problem/2493",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 6198,
+        "title": "옥상 정원 꾸미기",
+        "link": "https://www.acmicpc.net/problem/6198",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 17298,
+        "title": "오큰수",
+        "link": "https://www.acmicpc.net/problem/17298",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 3015,
+        "title": "오아시스 재결합",
+        "link": "https://www.acmicpc.net/problem/3015",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 6549,
+        "title": "히스토그램에서 가장 큰 직사각형",
+        "link": "https://www.acmicpc.net/problem/6549",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "큐",
+    "problems": [
+      {
+        "id": 10845,
+        "title": "큐",
+        "link": "https://www.acmicpc.net/problem/10845",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 18258,
+        "title": "큐 2",
+        "link": "https://www.acmicpc.net/problem/18258",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2164,
+        "title": "카드2",
+        "link": "https://www.acmicpc.net/problem/2164",
+        "difficulty": "| 기본 문제"
+      }
+    ]
+  },
+  {
+    "category": "덱",
+    "problems": [
+      {
+        "id": 10866,
+        "title": "덱",
+        "link": "https://www.acmicpc.net/problem/10866",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1021,
+        "title": "회전하는 큐",
+        "link": "https://www.acmicpc.net/problem/1021",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 5430,
+        "title": "AC",
+        "link": "https://www.acmicpc.net/problem/5430",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 11003,
+        "title": "최솟값 찾기",
+        "link": "https://www.acmicpc.net/problem/11003",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "스택의 활용(수식의 괄호 쌍)",
+    "problems": [
+      {
+        "id": 4949,
+        "title": "균형잡힌 세상",
+        "link": "https://www.acmicpc.net/problem/4949",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 3986,
+        "title": "좋은 단어",
+        "link": "https://www.acmicpc.net/problem/3986",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 9012,
+        "title": "괄호",
+        "link": "https://www.acmicpc.net/problem/9012",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 10799,
+        "title": "쇠막대기",
+        "link": "https://www.acmicpc.net/problem/10799",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2504,
+        "title": "괄호의 값",
+        "link": "https://www.acmicpc.net/problem/2504",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "BFS",
+    "problems": [
+      {
+        "id": 1926,
+        "title": "그림",
+        "link": "https://www.acmicpc.net/problem/1926",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 2178,
+        "title": "미로 탐색",
+        "link": "https://www.acmicpc.net/problem/2178",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 7576,
+        "title": "토마토",
+        "link": "https://www.acmicpc.net/problem/7576",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 4179,
+        "title": "불!",
+        "link": "https://www.acmicpc.net/problem/4179",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1697,
+        "title": "숨바꼭질",
+        "link": "https://www.acmicpc.net/problem/1697",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1012,
+        "title": "유기농 배추",
+        "link": "https://www.acmicpc.net/problem/1012",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 10026,
+        "title": "적록색약",
+        "link": "https://www.acmicpc.net/problem/10026",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 7569,
+        "title": "토마토",
+        "link": "https://www.acmicpc.net/problem/7569",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 7562,
+        "title": "나이트의 이동",
+        "link": "https://www.acmicpc.net/problem/7562",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 5427,
+        "title": "불",
+        "link": "https://www.acmicpc.net/problem/5427",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2583,
+        "title": "영역 구하기",
+        "link": "https://www.acmicpc.net/problem/2583",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2667,
+        "title": "단지번호붙이기",
+        "link": "https://www.acmicpc.net/problem/2667",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 5014,
+        "title": "스타트링크",
+        "link": "https://www.acmicpc.net/problem/5014",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2468,
+        "title": "안전 영역",
+        "link": "https://www.acmicpc.net/problem/2468",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 6593,
+        "title": "상범 빌딩",
+        "link": "https://www.acmicpc.net/problem/6593",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2206,
+        "title": "벽 부수고 이동하기",
+        "link": "https://www.acmicpc.net/problem/2206",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 9466,
+        "title": "텀 프로젝트",
+        "link": "https://www.acmicpc.net/problem/9466",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2573,
+        "title": "빙산",
+        "link": "https://www.acmicpc.net/problem/2573",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2146,
+        "title": "다리 만들기",
+        "link": "https://www.acmicpc.net/problem/2146",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 13549,
+        "title": "숨바꼭질 3",
+        "link": "https://www.acmicpc.net/problem/13549",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1600,
+        "title": "말이 되고픈 원숭이",
+        "link": "https://www.acmicpc.net/problem/1600",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 13913,
+        "title": "숨바꼭질 4",
+        "link": "https://www.acmicpc.net/problem/13913",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 14442,
+        "title": "벽 부수고 이동하기 2",
+        "link": "https://www.acmicpc.net/problem/14442",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 16933,
+        "title": "벽 부수고 이동하기 3",
+        "link": "https://www.acmicpc.net/problem/16933",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 16920,
+        "title": "확장 게임",
+        "link": "https://www.acmicpc.net/problem/16920",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 11967,
+        "title": "불켜기",
+        "link": "https://www.acmicpc.net/problem/11967",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 17071,
+        "title": "숨바꼭질 5",
+        "link": "https://www.acmicpc.net/problem/17071",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 9328,
+        "title": "열쇠",
+        "link": "https://www.acmicpc.net/problem/9328",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 3197,
+        "title": "백조의 호수",
+        "link": "https://www.acmicpc.net/problem/3197",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 20304,
+        "title": "비밀번호 제작",
+        "link": "https://www.acmicpc.net/problem/20304",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "재귀",
+    "problems": [
+      {
+        "id": 1629,
+        "title": "곱셈",
+        "link": "https://www.acmicpc.net/problem/1629",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 11729,
+        "title": "하노이 탑 이동 순서",
+        "link": "https://www.acmicpc.net/problem/11729",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1074,
+        "title": "Z",
+        "link": "https://www.acmicpc.net/problem/1074",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 17478,
+        "title": "재귀함수가 뭔가요?",
+        "link": "https://www.acmicpc.net/problem/17478",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1780,
+        "title": "종이의 개수",
+        "link": "https://www.acmicpc.net/problem/1780",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2630,
+        "title": "색종이 만들기",
+        "link": "https://www.acmicpc.net/problem/2630",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1992,
+        "title": "쿼드트리",
+        "link": "https://www.acmicpc.net/problem/1992",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2447,
+        "title": "별 찍기 - 10",
+        "link": "https://www.acmicpc.net/problem/2447",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2448,
+        "title": "별 찍기 - 11",
+        "link": "https://www.acmicpc.net/problem/2448",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 14956,
+        "title": "Philosopher’s Walk",
+        "link": "https://www.acmicpc.net/problem/14956",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "백트래킹",
+    "problems": [
+      {
+        "id": 15649,
+        "title": "N과 M (1)",
+        "link": "https://www.acmicpc.net/problem/15649",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 9663,
+        "title": "N-Queen",
+        "link": "https://www.acmicpc.net/problem/9663",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1182,
+        "title": "부분수열의 합",
+        "link": "https://www.acmicpc.net/problem/1182",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 15650,
+        "title": "N과 M (2)",
+        "link": "https://www.acmicpc.net/problem/15650",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 15651,
+        "title": "N과 M (3)",
+        "link": "https://www.acmicpc.net/problem/15651",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 15652,
+        "title": "N과 M (4)",
+        "link": "https://www.acmicpc.net/problem/15652",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 15654,
+        "title": "N과 M (5)",
+        "link": "https://www.acmicpc.net/problem/15654",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 15655,
+        "title": "N과 M (6)",
+        "link": "https://www.acmicpc.net/problem/15655",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 15656,
+        "title": "N과 M (7)",
+        "link": "https://www.acmicpc.net/problem/15656",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 15657,
+        "title": "N과 M (8)",
+        "link": "https://www.acmicpc.net/problem/15657",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 15663,
+        "title": "N과 M (9)",
+        "link": "https://www.acmicpc.net/problem/15663",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 15664,
+        "title": "N과 M (10)",
+        "link": "https://www.acmicpc.net/problem/15664",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 15665,
+        "title": "N과 M (11)",
+        "link": "https://www.acmicpc.net/problem/15665",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 15666,
+        "title": "N과 M (12)",
+        "link": "https://www.acmicpc.net/problem/15666",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 6603,
+        "title": "로또",
+        "link": "https://www.acmicpc.net/problem/6603",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1759,
+        "title": "암호 만들기",
+        "link": "https://www.acmicpc.net/problem/1759",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1941,
+        "title": "소문난 칠공주",
+        "link": "https://www.acmicpc.net/problem/1941",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 16987,
+        "title": "계란으로 계란치기",
+        "link": "https://www.acmicpc.net/problem/16987",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 18809,
+        "title": "Gaaaaaaaaaarden",
+        "link": "https://www.acmicpc.net/problem/18809",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1799,
+        "title": "비숍",
+        "link": "https://www.acmicpc.net/problem/1799",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "시뮬레이션",
+    "problems": [
+      {
+        "id": 15683,
+        "title": "감시",
+        "link": "https://www.acmicpc.net/problem/15683",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 18808,
+        "title": "스티커 붙이기",
+        "link": "https://www.acmicpc.net/problem/18808",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 12100,
+        "title": "2048 (Easy)",
+        "link": "https://www.acmicpc.net/problem/12100",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 15686,
+        "title": "치킨 배달",
+        "link": "https://www.acmicpc.net/problem/15686",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 11559,
+        "title": "Puyo Puyo",
+        "link": "https://www.acmicpc.net/problem/11559",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 14891,
+        "title": "톱니바퀴",
+        "link": "https://www.acmicpc.net/problem/14891",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 14499,
+        "title": "주사위 굴리기",
+        "link": "https://www.acmicpc.net/problem/14499",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 13335,
+        "title": "트럭",
+        "link": "https://www.acmicpc.net/problem/13335",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 16985,
+        "title": "Maaaaaaaaaze",
+        "link": "https://www.acmicpc.net/problem/16985",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 14503,
+        "title": "로봇 청소기",
+        "link": "https://www.acmicpc.net/problem/14503",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 3190,
+        "title": "뱀",
+        "link": "https://www.acmicpc.net/problem/3190",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 14500,
+        "title": "테트로미노",
+        "link": "https://www.acmicpc.net/problem/14500",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 13460,
+        "title": "구슬 탈출 2",
+        "link": "https://www.acmicpc.net/problem/13460",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 14502,
+        "title": "연구소",
+        "link": "https://www.acmicpc.net/problem/14502",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 14888,
+        "title": "연산자 끼워넣기",
+        "link": "https://www.acmicpc.net/problem/14888",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 14889,
+        "title": "스타트와 링크",
+        "link": "https://www.acmicpc.net/problem/14889",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 14890,
+        "title": "경사로",
+        "link": "https://www.acmicpc.net/problem/14890",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 15684,
+        "title": "사다리 조작",
+        "link": "https://www.acmicpc.net/problem/15684",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 15685,
+        "title": "드래곤 커브",
+        "link": "https://www.acmicpc.net/problem/15685",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 17281,
+        "title": "⚾",
+        "link": "https://www.acmicpc.net/problem/17281",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 5373,
+        "title": "큐빙",
+        "link": "https://www.acmicpc.net/problem/5373",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 16234,
+        "title": "인구 이동",
+        "link": "https://www.acmicpc.net/problem/16234",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 16235,
+        "title": "나무 재테크",
+        "link": "https://www.acmicpc.net/problem/16235",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 16236,
+        "title": "아기 상어",
+        "link": "https://www.acmicpc.net/problem/16236",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 17140,
+        "title": "이차원 배열과 연산",
+        "link": "https://www.acmicpc.net/problem/17140",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 17141,
+        "title": "연구소 2",
+        "link": "https://www.acmicpc.net/problem/17141",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 17142,
+        "title": "연구소 3",
+        "link": "https://www.acmicpc.net/problem/17142",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 17143,
+        "title": "낚시왕",
+        "link": "https://www.acmicpc.net/problem/17143",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 17144,
+        "title": "미세먼지 안녕!",
+        "link": "https://www.acmicpc.net/problem/17144",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 4991,
+        "title": "로봇 청소기",
+        "link": "https://www.acmicpc.net/problem/4991",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 16986,
+        "title": "인싸들의 가위바위보",
+        "link": "https://www.acmicpc.net/problem/16986",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 17779,
+        "title": "게리맨더링 2",
+        "link": "https://www.acmicpc.net/problem/17779",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 17837,
+        "title": "새로운 게임 2",
+        "link": "https://www.acmicpc.net/problem/17837",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 17822,
+        "title": "원판 돌리기",
+        "link": "https://www.acmicpc.net/problem/17822",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 17825,
+        "title": "주사위 윷놀이",
+        "link": "https://www.acmicpc.net/problem/17825",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 19235,
+        "title": "모노미노도미노",
+        "link": "https://www.acmicpc.net/problem/19235",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 20061,
+        "title": "모노미노도미노 2",
+        "link": "https://www.acmicpc.net/problem/20061",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 19236,
+        "title": "청소년 상어",
+        "link": "https://www.acmicpc.net/problem/19236",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 19237,
+        "title": "어른 상어",
+        "link": "https://www.acmicpc.net/problem/19237",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 19238,
+        "title": "스타트 택시",
+        "link": "https://www.acmicpc.net/problem/19238",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 20055,
+        "title": "컨베이어 벨트 위의 로봇",
+        "link": "https://www.acmicpc.net/problem/20055",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 20056,
+        "title": "마법사 상어와 파이어볼",
+        "link": "https://www.acmicpc.net/problem/20056",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 20057,
+        "title": "마법사 상어와 토네이도",
+        "link": "https://www.acmicpc.net/problem/20057",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 20058,
+        "title": "마법사 상어와 파이어스톰",
+        "link": "https://www.acmicpc.net/problem/20058",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 16637,
+        "title": "괄호 추가하기",
+        "link": "https://www.acmicpc.net/problem/16637",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 17070,
+        "title": "파이프 옮기기 1",
+        "link": "https://www.acmicpc.net/problem/17070",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 17135,
+        "title": "캐슬 디펜스",
+        "link": "https://www.acmicpc.net/problem/17135",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 17136,
+        "title": "색종이 붙이기",
+        "link": "https://www.acmicpc.net/problem/17136",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 17406,
+        "title": "배열 돌리기 4",
+        "link": "https://www.acmicpc.net/problem/17406",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 17471,
+        "title": "게리맨더링",
+        "link": "https://www.acmicpc.net/problem/17471",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 17472,
+        "title": "다리 만들기 2",
+        "link": "https://www.acmicpc.net/problem/17472",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 15898,
+        "title": "피아의 아틀리에 ~신비한 대회의 연금술사~",
+        "link": "https://www.acmicpc.net/problem/15898",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 21608,
+        "title": "상어 초등학교",
+        "link": "https://www.acmicpc.net/problem/21608",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 21609,
+        "title": "상어 중학교",
+        "link": "https://www.acmicpc.net/problem/21609",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 21610,
+        "title": "마법사 상어와 비바라기",
+        "link": "https://www.acmicpc.net/problem/21610",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 21611,
+        "title": "마법사 상어와 블리자드",
+        "link": "https://www.acmicpc.net/problem/21611",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 23288,
+        "title": "주사위 굴리기 2",
+        "link": "https://www.acmicpc.net/problem/23288",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 23289,
+        "title": "온풍기 안녕!",
+        "link": "https://www.acmicpc.net/problem/23289",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 23290,
+        "title": "마법사 상어와 복제",
+        "link": "https://www.acmicpc.net/problem/23290",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 23291,
+        "title": "어항 정리",
+        "link": "https://www.acmicpc.net/problem/23291",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2478,
+        "title": "자물쇠",
+        "link": "https://www.acmicpc.net/problem/2478",
+        "difficulty": "| 기본 문제"
+      }
+    ]
+  },
+  {
+    "category": "정렬 I",
+    "problems": [
+      {
+        "id": 2750,
+        "title": "수 정렬하기",
+        "link": "https://www.acmicpc.net/problem/2750",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2751,
+        "title": "수 정렬하기 2",
+        "link": "https://www.acmicpc.net/problem/2751",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 10989,
+        "title": "수 정렬하기 3",
+        "link": "https://www.acmicpc.net/problem/10989",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 11931,
+        "title": "수 정렬하기 4",
+        "link": "https://www.acmicpc.net/problem/11931",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 15688,
+        "title": "수 정렬하기 5",
+        "link": "https://www.acmicpc.net/problem/15688",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 10814,
+        "title": "나이순 정렬",
+        "link": "https://www.acmicpc.net/problem/10814",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 11650,
+        "title": "좌표 정렬하기",
+        "link": "https://www.acmicpc.net/problem/11650",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 11651,
+        "title": "좌표 정렬하기 2",
+        "link": "https://www.acmicpc.net/problem/11651",
+        "difficulty": "| 기본 문제"
+      }
+    ]
+  },
+  {
+    "category": "정렬 II",
+    "problems": [
+      {
+        "id": 1431,
+        "title": "시리얼 번호",
+        "link": "https://www.acmicpc.net/problem/1431",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 11652,
+        "title": "카드",
+        "link": "https://www.acmicpc.net/problem/11652",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 5648,
+        "title": "역원소 정렬",
+        "link": "https://www.acmicpc.net/problem/5648",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1181,
+        "title": "단어 정렬",
+        "link": "https://www.acmicpc.net/problem/1181",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2910,
+        "title": "빈도 정렬",
+        "link": "https://www.acmicpc.net/problem/2910",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 10814,
+        "title": "나이순 정렬",
+        "link": "https://www.acmicpc.net/problem/10814",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 11656,
+        "title": "접미사 배열",
+        "link": "https://www.acmicpc.net/problem/11656",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 10825,
+        "title": "국영수",
+        "link": "https://www.acmicpc.net/problem/10825",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 7795,
+        "title": "먹을 것인가 먹힐 것인가",
+        "link": "https://www.acmicpc.net/problem/7795",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "다이나믹 프로그래밍",
+    "problems": [
+      {
+        "id": 1463,
+        "title": "1로 만들기",
+        "link": "https://www.acmicpc.net/problem/1463",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 9095,
+        "title": "1, 2, 3 더하기",
+        "link": "https://www.acmicpc.net/problem/9095",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 2579,
+        "title": "계단 오르기",
+        "link": "https://www.acmicpc.net/problem/2579",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1149,
+        "title": "RGB거리",
+        "link": "https://www.acmicpc.net/problem/1149",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 11726,
+        "title": "2×n 타일링",
+        "link": "https://www.acmicpc.net/problem/11726",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 11659,
+        "title": "구간 합 구하기 4",
+        "link": "https://www.acmicpc.net/problem/11659",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 12852,
+        "title": "1로 만들기 2",
+        "link": "https://www.acmicpc.net/problem/12852",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1003,
+        "title": "피보나치 함수",
+        "link": "https://www.acmicpc.net/problem/1003",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1932,
+        "title": "정수 삼각형",
+        "link": "https://www.acmicpc.net/problem/1932",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 11727,
+        "title": "2×n 타일링 2",
+        "link": "https://www.acmicpc.net/problem/11727",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2193,
+        "title": "이친수",
+        "link": "https://www.acmicpc.net/problem/2193",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1912,
+        "title": "연속합",
+        "link": "https://www.acmicpc.net/problem/1912",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 11055,
+        "title": "가장 큰 증가하는 부분 수열",
+        "link": "https://www.acmicpc.net/problem/11055",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 11053,
+        "title": "가장 긴 증가하는 부분 수열",
+        "link": "https://www.acmicpc.net/problem/11053",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 9461,
+        "title": "파도반 수열",
+        "link": "https://www.acmicpc.net/problem/9461",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 14501,
+        "title": "퇴사",
+        "link": "https://www.acmicpc.net/problem/14501",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 15486,
+        "title": "퇴사 2",
+        "link": "https://www.acmicpc.net/problem/15486",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 10844,
+        "title": "쉬운 계단 수",
+        "link": "https://www.acmicpc.net/problem/10844",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2748,
+        "title": "피보나치 수 2",
+        "link": "https://www.acmicpc.net/problem/2748",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2240,
+        "title": "자두나무",
+        "link": "https://www.acmicpc.net/problem/2240",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 14002,
+        "title": "가장 긴 증가하는 부분 수열 4",
+        "link": "https://www.acmicpc.net/problem/14002",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2156,
+        "title": "포도주 시식",
+        "link": "https://www.acmicpc.net/problem/2156",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 15988,
+        "title": "1, 2, 3 더하기 3",
+        "link": "https://www.acmicpc.net/problem/15988",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2302,
+        "title": "극장 좌석",
+        "link": "https://www.acmicpc.net/problem/2302",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 11052,
+        "title": "카드 구매하기",
+        "link": "https://www.acmicpc.net/problem/11052",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 9465,
+        "title": "스티커",
+        "link": "https://www.acmicpc.net/problem/9465",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 11057,
+        "title": "오르막 수",
+        "link": "https://www.acmicpc.net/problem/11057",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2293,
+        "title": "동전 1",
+        "link": "https://www.acmicpc.net/problem/2293",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1904,
+        "title": "01타일",
+        "link": "https://www.acmicpc.net/problem/1904",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1788,
+        "title": "피보나치 수의 확장",
+        "link": "https://www.acmicpc.net/problem/1788",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 4883,
+        "title": "삼각 그래프",
+        "link": "https://www.acmicpc.net/problem/4883",
+        "difficulty": "| 기본 문제"
+      }
+    ]
+  },
+  {
+    "category": "그리디",
+    "problems": [
+      {
+        "id": 11047,
+        "title": "동전 0",
+        "link": "https://www.acmicpc.net/problem/11047",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1931,
+        "title": "회의실 배정",
+        "link": "https://www.acmicpc.net/problem/1931",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 2217,
+        "title": "로프",
+        "link": "https://www.acmicpc.net/problem/2217",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1026,
+        "title": "보물",
+        "link": "https://www.acmicpc.net/problem/1026",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 11399,
+        "title": "ATM",
+        "link": "https://www.acmicpc.net/problem/11399",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2457,
+        "title": "공주님의 정원",
+        "link": "https://www.acmicpc.net/problem/2457",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1541,
+        "title": "잃어버린 괄호",
+        "link": "https://www.acmicpc.net/problem/1541",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 11501,
+        "title": "주식",
+        "link": "https://www.acmicpc.net/problem/11501",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1744,
+        "title": "수 묶기",
+        "link": "https://www.acmicpc.net/problem/1744",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2847,
+        "title": "게임을 만든 동준이",
+        "link": "https://www.acmicpc.net/problem/2847",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1439,
+        "title": "뒤집기",
+        "link": "https://www.acmicpc.net/problem/1439",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 11000,
+        "title": "강의실 배정",
+        "link": "https://www.acmicpc.net/problem/11000",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 15903,
+        "title": "카드 합체 놀이",
+        "link": "https://www.acmicpc.net/problem/15903",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2170,
+        "title": "선 긋기",
+        "link": "https://www.acmicpc.net/problem/2170",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1700,
+        "title": "멀티탭 스케줄링",
+        "link": "https://www.acmicpc.net/problem/1700",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 8980,
+        "title": "택배",
+        "link": "https://www.acmicpc.net/problem/8980",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 7570,
+        "title": "줄 세우기",
+        "link": "https://www.acmicpc.net/problem/7570",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "수학",
+    "problems": [
+      {
+        "id": 1978,
+        "title": "소수 찾기",
+        "link": "https://www.acmicpc.net/problem/1978",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1929,
+        "title": "소수 구하기",
+        "link": "https://www.acmicpc.net/problem/1929",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 11653,
+        "title": "소인수분해",
+        "link": "https://www.acmicpc.net/problem/11653",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 6064,
+        "title": "카잉 달력",
+        "link": "https://www.acmicpc.net/problem/6064",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 11050,
+        "title": "이항 계수 1",
+        "link": "https://www.acmicpc.net/problem/11050",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 11051,
+        "title": "이항 계수 2",
+        "link": "https://www.acmicpc.net/problem/11051",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 15894,
+        "title": "수학은 체육과목 입니다",
+        "link": "https://www.acmicpc.net/problem/15894",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 4796,
+        "title": "캠핑",
+        "link": "https://www.acmicpc.net/problem/4796",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2960,
+        "title": "에라토스테네스의 체",
+        "link": "https://www.acmicpc.net/problem/2960",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1193,
+        "title": "분수찾기",
+        "link": "https://www.acmicpc.net/problem/1193",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 4948,
+        "title": "베르트랑 공준",
+        "link": "https://www.acmicpc.net/problem/4948",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1676,
+        "title": "팩토리얼 0의 개수",
+        "link": "https://www.acmicpc.net/problem/1676",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 9613,
+        "title": "GCD 합",
+        "link": "https://www.acmicpc.net/problem/9613",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2292,
+        "title": "벌집",
+        "link": "https://www.acmicpc.net/problem/2292",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2869,
+        "title": "달팽이는 올라가고 싶다",
+        "link": "https://www.acmicpc.net/problem/2869",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 10610,
+        "title": "30",
+        "link": "https://www.acmicpc.net/problem/10610",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 6359,
+        "title": "만취한 상범",
+        "link": "https://www.acmicpc.net/problem/6359",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 10250,
+        "title": "ACM 호텔",
+        "link": "https://www.acmicpc.net/problem/10250",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1456,
+        "title": "거의 소수",
+        "link": "https://www.acmicpc.net/problem/1456",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2839,
+        "title": "설탕 배달",
+        "link": "https://www.acmicpc.net/problem/2839",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 17103,
+        "title": "골드바흐 파티션",
+        "link": "https://www.acmicpc.net/problem/17103",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2312,
+        "title": "수 복원하기",
+        "link": "https://www.acmicpc.net/problem/2312",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 9020,
+        "title": "골드바흐의 추측",
+        "link": "https://www.acmicpc.net/problem/9020",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 5347,
+        "title": "LCM",
+        "link": "https://www.acmicpc.net/problem/5347",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1476,
+        "title": "날짜 계산",
+        "link": "https://www.acmicpc.net/problem/1476",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1011,
+        "title": "Fly me to the Alpha Centauri",
+        "link": "https://www.acmicpc.net/problem/1011",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1038,
+        "title": "감소하는 수",
+        "link": "https://www.acmicpc.net/problem/1038",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1057,
+        "title": "토너먼트",
+        "link": "https://www.acmicpc.net/problem/1057",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2004,
+        "title": "조합 0의 개수",
+        "link": "https://www.acmicpc.net/problem/2004",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1292,
+        "title": "쉽게 푸는 문제",
+        "link": "https://www.acmicpc.net/problem/1292",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1790,
+        "title": "수 이어 쓰기 2",
+        "link": "https://www.acmicpc.net/problem/1790",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 3036,
+        "title": "링",
+        "link": "https://www.acmicpc.net/problem/3036",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1735,
+        "title": "분수 합",
+        "link": "https://www.acmicpc.net/problem/1735",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 3343,
+        "title": "장미",
+        "link": "https://www.acmicpc.net/problem/3343",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1963,
+        "title": "소수 경로",
+        "link": "https://www.acmicpc.net/problem/1963",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1747,
+        "title": "소수&amp;팰린드롬",
+        "link": "https://www.acmicpc.net/problem/1747",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1256,
+        "title": "사전",
+        "link": "https://www.acmicpc.net/problem/1256",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2089,
+        "title": "-2진수",
+        "link": "https://www.acmicpc.net/problem/2089",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1019,
+        "title": "책 페이지",
+        "link": "https://www.acmicpc.net/problem/1019",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "이분탐색",
+    "problems": [
+      {
+        "id": 1920,
+        "title": "수 찾기",
+        "link": "https://www.acmicpc.net/problem/1920",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 10816,
+        "title": "숫자 카드 2",
+        "link": "https://www.acmicpc.net/problem/10816",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 18870,
+        "title": "좌표 압축",
+        "link": "https://www.acmicpc.net/problem/18870",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 2295,
+        "title": "세 수의 합",
+        "link": "https://www.acmicpc.net/problem/2295",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1654,
+        "title": "랜선 자르기",
+        "link": "https://www.acmicpc.net/problem/1654",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 10815,
+        "title": "숫자 카드",
+        "link": "https://www.acmicpc.net/problem/10815",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1822,
+        "title": "차집합",
+        "link": "https://www.acmicpc.net/problem/1822",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 16401,
+        "title": "과자 나눠주기",
+        "link": "https://www.acmicpc.net/problem/16401",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2805,
+        "title": "나무 자르기",
+        "link": "https://www.acmicpc.net/problem/2805",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 18869,
+        "title": "멀티버스 Ⅱ",
+        "link": "https://www.acmicpc.net/problem/18869",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2467,
+        "title": "용액",
+        "link": "https://www.acmicpc.net/problem/2467",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 3151,
+        "title": "합이 0",
+        "link": "https://www.acmicpc.net/problem/3151",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 14921,
+        "title": "용액 합성하기",
+        "link": "https://www.acmicpc.net/problem/14921",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1253,
+        "title": "좋다",
+        "link": "https://www.acmicpc.net/problem/1253",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2143,
+        "title": "두 배열의 합",
+        "link": "https://www.acmicpc.net/problem/2143",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2473,
+        "title": "세 용액",
+        "link": "https://www.acmicpc.net/problem/2473",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2110,
+        "title": "공유기 설치",
+        "link": "https://www.acmicpc.net/problem/2110",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 7453,
+        "title": "합이 0인 네 정수",
+        "link": "https://www.acmicpc.net/problem/7453",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 12015,
+        "title": "가장 긴 증가하는 부분 수열 2",
+        "link": "https://www.acmicpc.net/problem/12015",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2512,
+        "title": "예산",
+        "link": "https://www.acmicpc.net/problem/2512",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1477,
+        "title": "휴게소 세우기",
+        "link": "https://www.acmicpc.net/problem/1477",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "투 포인터",
+    "problems": [
+      {
+        "id": 2230,
+        "title": "수 고르기",
+        "link": "https://www.acmicpc.net/problem/2230",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1806,
+        "title": "부분합",
+        "link": "https://www.acmicpc.net/problem/1806",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1644,
+        "title": "소수의 연속합",
+        "link": "https://www.acmicpc.net/problem/1644",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2003,
+        "title": "수들의 합 2",
+        "link": "https://www.acmicpc.net/problem/2003",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 13144,
+        "title": "List of Unique Numbers",
+        "link": "https://www.acmicpc.net/problem/13144",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 22862,
+        "title": "가장 긴 짝수 연속한 부분 수열 (large)",
+        "link": "https://www.acmicpc.net/problem/22862",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2531,
+        "title": "회전 초밥",
+        "link": "https://www.acmicpc.net/problem/2531",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 20922,
+        "title": "겹치는 건 싫어",
+        "link": "https://www.acmicpc.net/problem/20922",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2461,
+        "title": "대표 선수",
+        "link": "https://www.acmicpc.net/problem/2461",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2283,
+        "title": "구간 자르기",
+        "link": "https://www.acmicpc.net/problem/2283",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 20366,
+        "title": "같이 눈사람 만들래?",
+        "link": "https://www.acmicpc.net/problem/20366",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "해시",
+    "problems": [
+      {
+        "id": 7785,
+        "title": "회사에 있는 사람",
+        "link": "https://www.acmicpc.net/problem/7785",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1620,
+        "title": "나는야 포켓몬 마스터 이다솜",
+        "link": "https://www.acmicpc.net/problem/1620",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 13414,
+        "title": "수강신청",
+        "link": "https://www.acmicpc.net/problem/13414",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 17219,
+        "title": "비밀번호 찾기",
+        "link": "https://www.acmicpc.net/problem/17219",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 9375,
+        "title": "패션왕 신해빈",
+        "link": "https://www.acmicpc.net/problem/9375",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 16165,
+        "title": "걸그룹 마스터 준석이",
+        "link": "https://www.acmicpc.net/problem/16165",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 11478,
+        "title": "서로 다른 부분 문자열의 개수",
+        "link": "https://www.acmicpc.net/problem/11478",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 19583,
+        "title": "싸이버개강총회",
+        "link": "https://www.acmicpc.net/problem/19583",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 20166,
+        "title": "문자열 지옥에 빠진 호석",
+        "link": "https://www.acmicpc.net/problem/20166",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "이진 검색 트리",
+    "problems": [
+      {
+        "id": 7662,
+        "title": "이중 우선순위 큐",
+        "link": "https://www.acmicpc.net/problem/7662",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1202,
+        "title": "보석 도둑",
+        "link": "https://www.acmicpc.net/problem/1202",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 21939,
+        "title": "문제 추천 시스템 Version 1",
+        "link": "https://www.acmicpc.net/problem/21939",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 23326,
+        "title": "홍익 투어리스트",
+        "link": "https://www.acmicpc.net/problem/23326",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 21944,
+        "title": "문제 추천 시스템 Version 2",
+        "link": "https://www.acmicpc.net/problem/21944",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 19700,
+        "title": "수업",
+        "link": "https://www.acmicpc.net/problem/19700",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1539,
+        "title": "이진 검색 트리",
+        "link": "https://www.acmicpc.net/problem/1539",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "우선순위 큐",
+    "problems": [
+      {
+        "id": 11286,
+        "title": "절댓값 힙",
+        "link": "https://www.acmicpc.net/problem/11286",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1715,
+        "title": "카드 정렬하기",
+        "link": "https://www.acmicpc.net/problem/1715",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1927,
+        "title": "최소 힙",
+        "link": "https://www.acmicpc.net/problem/1927",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2075,
+        "title": "N번째 큰 수",
+        "link": "https://www.acmicpc.net/problem/2075",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 11279,
+        "title": "최대 힙",
+        "link": "https://www.acmicpc.net/problem/11279",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 13975,
+        "title": "파일 합치기 3",
+        "link": "https://www.acmicpc.net/problem/13975",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1655,
+        "title": "가운데를 말해요",
+        "link": "https://www.acmicpc.net/problem/1655",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1781,
+        "title": "컵라면",
+        "link": "https://www.acmicpc.net/problem/1781",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "그래프",
+    "problems": [
+      {
+        "id": 11724,
+        "title": "연결 요소의 개수",
+        "link": "https://www.acmicpc.net/problem/11724",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1260,
+        "title": "DFS와 BFS",
+        "link": "https://www.acmicpc.net/problem/1260",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 2606,
+        "title": "바이러스",
+        "link": "https://www.acmicpc.net/problem/2606",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 5567,
+        "title": "결혼식",
+        "link": "https://www.acmicpc.net/problem/5567",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 11403,
+        "title": "경로 찾기",
+        "link": "https://www.acmicpc.net/problem/11403",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2660,
+        "title": "회장뽑기",
+        "link": "https://www.acmicpc.net/problem/2660",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1389,
+        "title": "케빈 베이컨의 6단계 법칙",
+        "link": "https://www.acmicpc.net/problem/1389",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1325,
+        "title": "효율적인 해킹",
+        "link": "https://www.acmicpc.net/problem/1325",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 6118,
+        "title": "숨바꼭질",
+        "link": "https://www.acmicpc.net/problem/6118",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1707,
+        "title": "이분 그래프",
+        "link": "https://www.acmicpc.net/problem/1707",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2617,
+        "title": "구슬 찾기",
+        "link": "https://www.acmicpc.net/problem/2617",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1043,
+        "title": "거짓말",
+        "link": "https://www.acmicpc.net/problem/1043",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 5214,
+        "title": "환승",
+        "link": "https://www.acmicpc.net/problem/5214",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "트리",
+    "problems": [
+      {
+        "id": 11725,
+        "title": "트리의 부모 찾기",
+        "link": "https://www.acmicpc.net/problem/11725",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1991,
+        "title": "트리 순회",
+        "link": "https://www.acmicpc.net/problem/1991",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 4803,
+        "title": "트리",
+        "link": "https://www.acmicpc.net/problem/4803",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 15681,
+        "title": "트리와 쿼리",
+        "link": "https://www.acmicpc.net/problem/15681",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1240,
+        "title": "노드사이의 거리",
+        "link": "https://www.acmicpc.net/problem/1240",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 22856,
+        "title": "트리 순회",
+        "link": "https://www.acmicpc.net/problem/22856",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1068,
+        "title": "트리",
+        "link": "https://www.acmicpc.net/problem/1068",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 20955,
+        "title": "민서의 응급 수술",
+        "link": "https://www.acmicpc.net/problem/20955",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 14267,
+        "title": "회사 문화 1",
+        "link": "https://www.acmicpc.net/problem/14267",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2250,
+        "title": "트리의 높이와 너비",
+        "link": "https://www.acmicpc.net/problem/2250",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2533,
+        "title": "사회망 서비스(SNS)",
+        "link": "https://www.acmicpc.net/problem/2533",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1967,
+        "title": "트리의 지름",
+        "link": "https://www.acmicpc.net/problem/1967",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1167,
+        "title": "트리의 지름",
+        "link": "https://www.acmicpc.net/problem/1167",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "위상 정렬",
+    "problems": [
+      {
+        "id": 2252,
+        "title": "줄 세우기",
+        "link": "https://www.acmicpc.net/problem/2252",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 2623,
+        "title": "음악프로그램",
+        "link": "https://www.acmicpc.net/problem/2623",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 21276,
+        "title": "계보 복원가 호석",
+        "link": "https://www.acmicpc.net/problem/21276",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1766,
+        "title": "문제집",
+        "link": "https://www.acmicpc.net/problem/1766",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2056,
+        "title": "작업",
+        "link": "https://www.acmicpc.net/problem/2056",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1005,
+        "title": "ACM Craft",
+        "link": "https://www.acmicpc.net/problem/1005",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2637,
+        "title": "장난감 조립",
+        "link": "https://www.acmicpc.net/problem/2637",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "최소 신장 트리",
+    "problems": [
+      {
+        "id": 1197,
+        "title": "최소 스패닝 트리",
+        "link": "https://www.acmicpc.net/problem/1197",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1368,
+        "title": "물대기",
+        "link": "https://www.acmicpc.net/problem/1368",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 9372,
+        "title": "상근이의 여행",
+        "link": "https://www.acmicpc.net/problem/9372",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 16398,
+        "title": "행성 연결",
+        "link": "https://www.acmicpc.net/problem/16398",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1647,
+        "title": "도시 분할 계획",
+        "link": "https://www.acmicpc.net/problem/1647",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 13418,
+        "title": "학교 탐방하기",
+        "link": "https://www.acmicpc.net/problem/13418",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1774,
+        "title": "우주신과의 교감",
+        "link": "https://www.acmicpc.net/problem/1774",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 10423,
+        "title": "전기가 부족해",
+        "link": "https://www.acmicpc.net/problem/10423",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2887,
+        "title": "행성 터널",
+        "link": "https://www.acmicpc.net/problem/2887",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "플로이드 알고리즘",
+    "problems": [
+      {
+        "id": 11404,
+        "title": "플로이드",
+        "link": "https://www.acmicpc.net/problem/11404",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 11780,
+        "title": "플로이드 2",
+        "link": "https://www.acmicpc.net/problem/11780",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 14938,
+        "title": "서강그라운드",
+        "link": "https://www.acmicpc.net/problem/14938",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 21940,
+        "title": "가운데에서 만나기",
+        "link": "https://www.acmicpc.net/problem/21940",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 17182,
+        "title": "우주 탐사선",
+        "link": "https://www.acmicpc.net/problem/17182",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 13168,
+        "title": "내일로 여행",
+        "link": "https://www.acmicpc.net/problem/13168",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1956,
+        "title": "운동",
+        "link": "https://www.acmicpc.net/problem/1956",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 11562,
+        "title": "백양로 브레이크",
+        "link": "https://www.acmicpc.net/problem/11562",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1507,
+        "title": "궁금한 민호",
+        "link": "https://www.acmicpc.net/problem/1507",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1719,
+        "title": "택배",
+        "link": "https://www.acmicpc.net/problem/1719",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 13314,
+        "title": "플로이드에 오타가?",
+        "link": "https://www.acmicpc.net/problem/13314",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 23286,
+        "title": "허들 넘기",
+        "link": "https://www.acmicpc.net/problem/23286",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 13141,
+        "title": "Ignition",
+        "link": "https://www.acmicpc.net/problem/13141",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 23258,
+        "title": "밤편지",
+        "link": "https://www.acmicpc.net/problem/23258",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1602,
+        "title": "도망자 원숭이",
+        "link": "https://www.acmicpc.net/problem/1602",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "다익스트라 알고리즘",
+    "problems": [
+      {
+        "id": 1753,
+        "title": "최단경로",
+        "link": "https://www.acmicpc.net/problem/1753",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 11779,
+        "title": "최소비용 구하기 2",
+        "link": "https://www.acmicpc.net/problem/11779",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1238,
+        "title": "파티",
+        "link": "https://www.acmicpc.net/problem/1238",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1504,
+        "title": "특정한 최단 경로",
+        "link": "https://www.acmicpc.net/problem/1504",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1916,
+        "title": "최소비용 구하기",
+        "link": "https://www.acmicpc.net/problem/1916",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1261,
+        "title": "알고스팟",
+        "link": "https://www.acmicpc.net/problem/1261",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 17835,
+        "title": "면접보는 승범이네",
+        "link": "https://www.acmicpc.net/problem/17835",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 20183,
+        "title": "골목 대장 호석 - 효율성 2",
+        "link": "https://www.acmicpc.net/problem/20183",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 24042,
+        "title": "횡단보도",
+        "link": "https://www.acmicpc.net/problem/24042",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1162,
+        "title": "도로포장",
+        "link": "https://www.acmicpc.net/problem/1162",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1854,
+        "title": "K번째 최단경로 찾기",
+        "link": "https://www.acmicpc.net/problem/1854",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 5719,
+        "title": "거의 최단 경로",
+        "link": "https://www.acmicpc.net/problem/5719",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 13907,
+        "title": "세금",
+        "link": "https://www.acmicpc.net/problem/13907",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 22870,
+        "title": "산책 (large)",
+        "link": "https://www.acmicpc.net/problem/22870",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "KMP",
+    "problems": [
+      {
+        "id": 16916,
+        "title": "부분 문자열",
+        "link": "https://www.acmicpc.net/problem/16916",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 16172,
+        "title": "나는 친구가 적다 (Large)",
+        "link": "https://www.acmicpc.net/problem/16172",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1786,
+        "title": "찾기",
+        "link": "https://www.acmicpc.net/problem/1786",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1893,
+        "title": "시저 암호",
+        "link": "https://www.acmicpc.net/problem/1893",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1305,
+        "title": "광고",
+        "link": "https://www.acmicpc.net/problem/1305",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 4354,
+        "title": "문자열 제곱",
+        "link": "https://www.acmicpc.net/problem/4354",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 11585,
+        "title": "속타는 저녁 메뉴",
+        "link": "https://www.acmicpc.net/problem/11585",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 10266,
+        "title": "시계 사진들",
+        "link": "https://www.acmicpc.net/problem/10266",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "트라이",
+    "problems": [
+      {
+        "id": 14425,
+        "title": "문자열 집합",
+        "link": "https://www.acmicpc.net/problem/14425",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 14426,
+        "title": "접두사 찾기",
+        "link": "https://www.acmicpc.net/problem/14426",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 5052,
+        "title": "전화번호 목록",
+        "link": "https://www.acmicpc.net/problem/5052",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 7432,
+        "title": "디스크 트리",
+        "link": "https://www.acmicpc.net/problem/7432",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 14725,
+        "title": "개미굴",
+        "link": "https://www.acmicpc.net/problem/14725",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 16934,
+        "title": "게임 닉네임",
+        "link": "https://www.acmicpc.net/problem/16934",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 9202,
+        "title": "Boggle",
+        "link": "https://www.acmicpc.net/problem/9202",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 16906,
+        "title": "욱제어",
+        "link": "https://www.acmicpc.net/problem/16906",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 5670,
+        "title": "휴대폰 자판",
+        "link": "https://www.acmicpc.net/problem/5670",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 5446,
+        "title": "용량 부족",
+        "link": "https://www.acmicpc.net/problem/5446",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "문자열 기초",
+    "problems": [
+      {
+        "id": 1543,
+        "title": "문서 검색",
+        "link": "https://www.acmicpc.net/problem/1543",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 2941,
+        "title": "크로아티아 알파벳",
+        "link": "https://www.acmicpc.net/problem/2941",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 9996,
+        "title": "한국이 그리울 땐 서버에 접속하지",
+        "link": "https://www.acmicpc.net/problem/9996",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 3613,
+        "title": "Java vs C++",
+        "link": "https://www.acmicpc.net/problem/3613",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2870,
+        "title": "수학숙제",
+        "link": "https://www.acmicpc.net/problem/2870",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1969,
+        "title": "DNA",
+        "link": "https://www.acmicpc.net/problem/1969",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2999,
+        "title": "비밀 이메일",
+        "link": "https://www.acmicpc.net/problem/2999",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 9536,
+        "title": "여우는 어떻게 울지?",
+        "link": "https://www.acmicpc.net/problem/9536",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 15312,
+        "title": "이름 궁합",
+        "link": "https://www.acmicpc.net/problem/15312",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 3107,
+        "title": "IPv6",
+        "link": "https://www.acmicpc.net/problem/3107",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 16719,
+        "title": "ZOAC",
+        "link": "https://www.acmicpc.net/problem/16719",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 16113,
+        "title": "시그널",
+        "link": "https://www.acmicpc.net/problem/16113",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 23304,
+        "title": "아카라카",
+        "link": "https://www.acmicpc.net/problem/23304",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 6581,
+        "title": "HTML",
+        "link": "https://www.acmicpc.net/problem/6581",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 17413,
+        "title": "단어 뒤집기 2",
+        "link": "https://www.acmicpc.net/problem/17413",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1213,
+        "title": "팰린드롬 만들기",
+        "link": "https://www.acmicpc.net/problem/1213",
+        "difficulty": "| 기본 문제"
+      }
+    ]
+  },
+  {
+    "category": "비트마스킹",
+    "problems": [
+      {
+        "id": 11723,
+        "title": "집합",
+        "link": "https://www.acmicpc.net/problem/11723",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1497,
+        "title": "기타콘서트",
+        "link": "https://www.acmicpc.net/problem/1497",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 2961,
+        "title": "도영이가 만든 맛있는 음식",
+        "link": "https://www.acmicpc.net/problem/2961",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 15787,
+        "title": "기차가 어둠을 헤치고 은하수를",
+        "link": "https://www.acmicpc.net/problem/15787",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 24389,
+        "title": "2의 보수",
+        "link": "https://www.acmicpc.net/problem/24389",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2064,
+        "title": "IP 주소",
+        "link": "https://www.acmicpc.net/problem/2064",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 17114,
+        "title": "하이퍼 토마토",
+        "link": "https://www.acmicpc.net/problem/17114",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "Union-Find",
+    "problems": [
+      {
+        "id": 1717,
+        "title": "집합의 표현",
+        "link": "https://www.acmicpc.net/problem/1717",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 7511,
+        "title": "소셜 네트워킹 어플리케이션",
+        "link": "https://www.acmicpc.net/problem/7511",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1976,
+        "title": "여행 가자",
+        "link": "https://www.acmicpc.net/problem/1976",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 20040,
+        "title": "사이클 게임",
+        "link": "https://www.acmicpc.net/problem/20040",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 18116,
+        "title": "로봇 조립",
+        "link": "https://www.acmicpc.net/problem/18116",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 17619,
+        "title": "개구리 점프",
+        "link": "https://www.acmicpc.net/problem/17619",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 14595,
+        "title": "동방 프로젝트 (Large)",
+        "link": "https://www.acmicpc.net/problem/14595",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 10775,
+        "title": "공항",
+        "link": "https://www.acmicpc.net/problem/10775",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2162,
+        "title": "선분 그룹",
+        "link": "https://www.acmicpc.net/problem/2162",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  },
+  {
+    "category": "다이나믹 프로그래밍 심화",
+    "problems": [
+      {
+        "id": 9251,
+        "title": "LCS",
+        "link": "https://www.acmicpc.net/problem/9251",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 9084,
+        "title": "동전",
+        "link": "https://www.acmicpc.net/problem/9084",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 12865,
+        "title": "평범한 배낭",
+        "link": "https://www.acmicpc.net/problem/12865",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1915,
+        "title": "가장 큰 정사각형",
+        "link": "https://www.acmicpc.net/problem/1915",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1351,
+        "title": "무한 수열",
+        "link": "https://www.acmicpc.net/problem/1351",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1937,
+        "title": "욕심쟁이 판다",
+        "link": "https://www.acmicpc.net/problem/1937",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1949,
+        "title": "우수 마을",
+        "link": "https://www.acmicpc.net/problem/1949",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 1005,
+        "title": "ACM Craft",
+        "link": "https://www.acmicpc.net/problem/1005",
+        "difficulty": "| 연습 문제"
+      },
+      {
+        "id": 10942,
+        "title": "팰린드롬?",
+        "link": "https://www.acmicpc.net/problem/10942",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 1699,
+        "title": "제곱수의 합",
+        "link": "https://www.acmicpc.net/problem/1699",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 9657,
+        "title": "돌 게임 3",
+        "link": "https://www.acmicpc.net/problem/9657",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 11660,
+        "title": "구간 합 구하기 5",
+        "link": "https://www.acmicpc.net/problem/11660",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2011,
+        "title": "암호코드",
+        "link": "https://www.acmicpc.net/problem/2011",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 12784,
+        "title": "인하니카 공화국",
+        "link": "https://www.acmicpc.net/problem/12784",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 25515,
+        "title": "트리 노드 합의 최댓값",
+        "link": "https://www.acmicpc.net/problem/25515",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 21276,
+        "title": "계보 복원가 호석",
+        "link": "https://www.acmicpc.net/problem/21276",
+        "difficulty": "| 기본 문제"
+      },
+      {
+        "id": 2294,
+        "title": "동전 2",
+        "link": "https://www.acmicpc.net/problem/2294",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2133,
+        "title": "타일 채우기",
+        "link": "https://www.acmicpc.net/problem/2133",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 1520,
+        "title": "내리막 길",
+        "link": "https://www.acmicpc.net/problem/1520",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2482,
+        "title": "색상환",
+        "link": "https://www.acmicpc.net/problem/2482",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 27501,
+        "title": "RGB트리",
+        "link": "https://www.acmicpc.net/problem/27501",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 24232,
+        "title": "망가진 나무",
+        "link": "https://www.acmicpc.net/problem/24232",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 3665,
+        "title": "최종 순위",
+        "link": "https://www.acmicpc.net/problem/3665",
+        "difficulty": "| 응용 문제"
+      },
+      {
+        "id": 2611,
+        "title": "자동차경주",
+        "link": "https://www.acmicpc.net/problem/2611",
+        "difficulty": "| 응용 문제"
+      }
+    ]
+  }
+]
