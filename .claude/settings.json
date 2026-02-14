@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m src.main *)",
+      "Bash(pip install *)",
+      "Bash(python3 -m pip install *)",
+      "Bash(git status)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Read"
+    ],
+    "deny": [
+      "Read(.env)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -c \"import py_compile, sys, json; data=json.load(sys.stdin); fp=data.get('tool_input',{}).get('file_path',''); fp and fp.endswith('.py') and py_compile.compile(fp, doraise=True)\" 2>&1 || true"
+          }
+        ]
+      }
+    ]
+  }
+}
